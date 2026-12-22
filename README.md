@@ -7,8 +7,10 @@ No build step. Open `index.html`, or import this repo in Vercel with the framewo
 
 ## Files
 - `sim.js`: every rule and price. Plots, building sizes, equipment, wages, vehicles, routes, heat, raids
-- `models.js`: 3D models for equipment, people, vehicles and the street
-- `gl.js`: the 3D renderer (WebGL 2, shadows, lights)
+- `models.js`: 3D models for equipment, vehicles, signs and the street
+- `people.js`: bodies, faces, hair, clothes and how people move
+- `fx.js`: smoke, soft moving shadows, light on the ground
+- `gl.js`: the 3D renderer (WebGL 2, shadows, lights, glow)
 - `portrait.js`: staff faces and how stress changes them
 - `ui.js`: menus, touch controls, camera, day and night
 - `index.html`: layout and styles
